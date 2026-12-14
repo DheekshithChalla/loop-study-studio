@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#f5f3ff" />
+  <meta name="description" content="A pocket-sized AI study studio that turns confusing topics into clear lessons, quick checks and a plan you can actually finish." />
+  <title>Loop — make learning click</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#home" aria-label="Loop home"><span class="brand-mark">↗</span><span>loop<span class="brand-dot">.</span></span></a>
+      <div class="side-label">YOUR SPACE</div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#home"><span>⌂</span> Today</a>
+        <a class="nav-link" href="#studio"><span>✳</span> Study studio</a>
+        <a class="nav-link" href="#library"><span>▤</span> My library</a>
+      </nav>
+      <div class="side-label topics-label">PICK UP A THREAD</div>
+      <div class="topic-list">
+        <button class="topic-link" data-topic="How does photosynthesis work?"><i class="topic-dot green"></i> Photosynthesis</button>
+        <button class="topic-link" data-topic="Explain Newton's laws of motion simply."><i class="topic-dot orange"></i> Newton's laws</button>
+        <button class="topic-link" data-topic="Help me understand fractions with examples."><i class="topic-dot pink"></i> Fractions</button>
+      </div>
+      <div class="sidebar-bottom"><div class="streak-card"><span class="streak-icon">✦</span><div><strong>Little steps add up.</strong><p>One 10-minute loop today?</p></div></div><div class="profile"><div class="avatar">D</div><div><strong>Hey, learner</strong><small>Your pace, your path</small></div><span class="profile-more">•••</span></div></div>
+    </aside>
+    <main id="home" class="main-content">
+      <header class="topbar"><div class="breadcrumb">MONDAY, YOUR WAY <span>✦</span></div><div class="top-actions"><span class="streak-pill">🔥 <b id="streak-count">3</b> day streak</span><button class="icon-button" aria-label="Notifications">♧<i></i></button></div></header>
+      <section class="welcome-row"><div><p class="eyebrow">A FRESH PAGE</p><h1>Make a little<br/><span>progress today.</span></h1><p class="welcome-copy">Curiosity looks good on you. What are we figuring out?</p></div><div class="sun-art" aria-hidden="true"><span class="sun-ring ring-one"></span><span class="sun-ring ring-two"></span><span class="sun-core">✳</span><span class="sun-spark spark-a">✦</span><span class="sun-spark spark-b">✧</span><span class="sun-note">take it<br/>one idea<br/>at a time</span></div></section>
+      <section class="workspace-grid">
+        <div class="left-column">
+          <section class="ask-card" id="studio"><div class="ask-top"><div><span class="ai-chip"><span class="pulse"></span> YOUR AI STUDY BUDDY</span><h2>What feels a bit fuzzy?</h2><p>Drop in a topic. We’ll find a way in, together.</p></div><div class="sparkle-art" aria-hidden="true">✳</div></div>
+            <form id="ask-form"><label class="sr-only" for="topic-input">Topic or question</label><textarea id="topic-input" rows="2" maxlength="500" placeholder="Try “Why does the moon change shape?”"></textarea><div class="ask-controls"><div class="mode-label"><span class="mode-icon">◉</span><span>Explain it simply</span><span class="chevron">⌄</span></div><button class="primary-button" type="submit"><span>Make it click</span><span>↗</span></button></div></form>
+            <div class="prompt-row"><span>TRY A LITTLE NUDGE</span><button data-prompt="Explain it with a real-life example">Real-life example ↗</button><button data-prompt="Give me a 3-question quick quiz">Quick quiz ↗</button><button data-prompt="Make a 10-minute study plan">Study plan ↗</button></div>
+          </section>
+          <section class="lesson-card hidden" id="lesson-card" aria-live="polite"><div class="lesson-head"><div><span class="ai-chip"><span class="pulse"></span> YOUR MINI LESSON</span><h2 id="lesson-title">A new way in</h2></div><button class="icon-button close-lesson" aria-label="Close lesson">×</button></div><div class="lesson-body" id="lesson-body"></div><div class="lesson-actions"><button id="quiz-button" class="secondary-button">Check what stuck <span>↗</span></button><button id="save-button" class="text-button">♡ Save to library</button></div><div id="quiz-area" class="quiz-area hidden"></div></section>
+          <section class="continue-section" id="library"><div class="section-heading"><div><p class="eyebrow">SMALL WINS COUNT</p><h2>Keep the good going</h2></div><a href="#studio" class="see-all">See your library <span>↗</span></a></div><div class="continue-grid"><button class="continue-card card-lime" data-topic="Explain photosynthesis in a simple way, with an analogy."><span class="continue-icon">☼</span><span class="card-meta">BIOLOGY · 8 MIN</span><strong>Plants make their own lunch</strong><span class="card-foot">Pick up where you left off <b>↗</b></span></button><button class="continue-card card-lilac" data-topic="Explain fractions using pizza and everyday examples."><span class="continue-icon">◒</span><span class="card-meta">MATHS · 5 MIN</span><strong>Fractions, piece by piece</strong><span class="card-foot">A tiny refresher <b>↗</b></span></button><button class="continue-card card-peach" data-topic="Explain Newton's first law using a bus ride example."><span class="continue-icon">↝</span><span class="card-meta">PHYSICS · 10 MIN</span><strong>Why the bus makes you lean</strong><span class="card-foot">One more good question <b>↗</b></span></button></div></section>
+        </div>
+        <aside class="right-column"><section class="daily-card"><div class="daily-top"><span class="eyebrow">YOUR DAILY LOOP</span><span class="target-label">3 of 4 days</span></div><div class="week-dots"><div class="day done"><i>✓</i><span>M</span></div><div class="day done"><i>✓</i><span>T</span></div><div class="day done"><i>✓</i><span>W</span></div><div class="day today"><i>✦</i><span>T</span></div><div class="day"><i></i><span>F</span></div><div class="day"><i></i><span>S</span></div><div class="day"><i></i><span>S</span></div></div><p>Ten minutes is plenty.<br/><strong>Keep your streak gently alive.</strong></p></section>
+          <section class="insight-card"><div class="insight-icon">↗</div><span class="eyebrow">A NOTE TO KEEP</span><h3>Confused is a good place to start.</h3><p>Every question is your brain making a new connection. Stay curious.</p><span class="insight-doodle">✳</span></section>
+          <section class="tool-card"><div class="tool-header"><span class="tool-icon">◷</span><div><strong>Focus, softly.</strong><small>A tiny timer for your next loop</small></div></div><div class="timer-display" id="timer-display">10:00</div><div class="timer-track"><span id="timer-progress"></span></div><button id="timer-button" class="timer-button">Start a 10 min session <span>↗</span></button></section>
+          <div class="privacy-note"><span>⌑</span> Your questions stay yours. No grades, no judgement.</div>
+        </aside>
+      </section>
+      <footer><span>Made for curious minds, everywhere.</span><span>One idea at a time <b>✳</b></span></footer>
+    </main>
+    <div class="toast" id="toast" role="status"></div>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
