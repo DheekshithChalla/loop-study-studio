@@ -2,6 +2,10 @@
 
 Loop is a phone-first study studio for a specific moment: a learner is stuck on one idea and needs a clear way in. A short lesson pairs a plain explanation with an everyday analogy and four small steps. Then the learner can practise recall, flip through flashcards or follow a ten-minute plan.
 
+## Team
+
+**Dheekshith Challa** and **Shravan Kumar S** are first-year B.Tech Information Science and Engineering students at NMIT, Bengaluru.
+
 ## What works in the public demo
 
 - A searchable 48-topic starter shelf spanning Grades 1–5, 6–8, 9–12 and engineering.
