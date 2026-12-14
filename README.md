@@ -2,6 +2,9 @@
 
 Loop is a phone-first study studio for a specific moment: a learner is stuck on one idea and needs a clear way in. A short lesson pairs a plain explanation with an everyday analogy and four small steps. Then the learner can practise recall, flip through flashcards or follow a ten-minute plan.
 
+## LIVE DEMO LINK
+https://dheekshithchalla.github.io/loop-study-studio/index.html?fresh=20261214-1950
+
 ## Team
 
 **Dheekshith Challa** and **Shravan Kumar S** are first-year B.Tech Information Science and Engineering students at NMIT, Bengaluru.
