@@ -2,8 +2,28 @@
 
 Loop is a phone-first study studio for a specific moment: a learner is stuck on one idea and needs a clear way in. A short lesson pairs a plain explanation with an everyday analogy and four small steps. Then the learner can practise recall, flip through flashcards or follow a ten-minute plan.
 
-## LIVE DEMO LINK
-https://dheekshithchalla.github.io/loop-study-studio/index.html?fresh=20261214-1950
+## Live demo
+
+[Open Loop on GitHub Pages](https://dheekshithchalla.github.io/loop-study-studio/)
+
+## iQOO Builders Cup
+
+Loop is a student-built learning concept prepared for the **iQOO Builders Cup – India Edition**, a mobile-first AI hackathon presented by iQOO and organised by Reskilll. The event calls for mobile experiences built for and presented on the iQOO 16, with the phone central to the solution. See the [official challenge page](https://iqoobuilderscup.reskilll.com/) and [participant terms](https://iqoobuilderscup.reskilll.com/terms/) for current details and requirements.
+
+The India Edition is organised by Reskilll (Newdev Technologies Private Limited) and presented by iQOO, a vivo Mobile India brand. The published 2026 schedule lists idea submissions through December 15, the Round 1 shortlist on December 16, an online prototype round from December 16–20, finalist announcements on December 22, and a 30-hour Bengaluru finale on December 26–27. Teams may have one to three members. Check the official pages for changes.
+
+### The idea
+
+Make a phone a pocket-sized, welcoming tutor. A learner can look up a concept from primary school through engineering, ask a question by voice or text, scan a problem, and get a short explanation they can act on. Loop then turns that lesson into practice and a simple way to keep learning over time.
+
+### Why it fits a mobile-first challenge
+
+- **Built around everyday phone input:** a learner can type, speak, or use the camera to start from the question in front of them.
+- **AI-supported tutoring:** a server API can create level-aware explanations, notes, quizzes and doubt answers; the API key stays on the server.
+- **Learning that continues after the answer:** flashcards, quizzes, saved notes, a focus timer and streaks encourage active recall and regular practice.
+- **A broad education use case:** the searchable concept shelf spans early school learning through engineering topics.
+
+The current public prototype is a responsive web app. Its camera and voice features use browser capabilities, and generated AI answers require a separately deployed server API. It does not currently claim iQOO-specific device integration or on-device AI. Any hackathon submission should be built and presented in line with the event's current rules, including its requirements for original work and the iQOO 16 experience.
 
 ## Team
 
