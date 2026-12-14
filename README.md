@@ -6,6 +6,10 @@ Loop is a phone-first study studio for a specific moment: a learner is stuck on 
 
 [Open Loop on GitHub Pages](https://dheekshithchalla.github.io/loop-study-studio/)
 
+## Install Loop on Android
+
+Loop can be installed from the live site as a Progressive Web App (PWA), so it opens in its own app window and gets a home-screen icon. In Chrome on Android, open the live demo, tap the menu, then choose **Install app** or **Add to Home screen**. This browser install is free and does not require a Play Store listing; it uses the hosted website and updates when the site updates.
+
 ## iQOO Builders Cup
 
 Loop is a student-built learning concept prepared for the **iQOO Builders Cup – India Edition**, a mobile-first AI hackathon presented by iQOO and organised by Reskilll. The event calls for mobile experiences built for and presented on the iQOO 16, with the phone central to the solution. See the [official challenge page](https://iqoobuilderscup.reskilll.com/) and [participant terms](https://iqoobuilderscup.reskilll.com/terms/) for current details and requirements.
