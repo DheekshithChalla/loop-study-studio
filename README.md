@@ -4,7 +4,7 @@ Loop is a phone-first learning studio for the moment a student gets stuck. It tu
 
 ## Live demo
 
-[Open Loop on GitHub Pages](https://dheekshithchalla.github.io/loop-study-studio/)
+[Open Loop on GitHub Pages(web version)](https://dheekshithchalla.github.io/loop-study-studio/)
 
 [Watch the short demo](https://www.youtube.com/shorts/J19-Dt_j5fg)
 
