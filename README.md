@@ -8,6 +8,9 @@ Loop is a phone-first learning studio for the moment a student gets stuck. It tu
 
 [Watch the short demo](https://www.youtube.com/shorts/J19-Dt_j5fg)
 
+ [APK Download Link](https://github.com/DheekshithChalla/loop-study-studio/releases/download/v0.1.0-demo/loop-android-demo-v0.1.0.apk)
+ **Don't worry Loop's APK is not Harmfull, Just Launch it and Download it in you Phone.**
+
 ## Install Loop on Android
 
 Loop can be installed from the live site as a Progressive Web App (PWA), so it opens in its own app window and gets a home-screen icon. In Chrome on Android, open the live demo, tap the menu, then choose **Install app** or **Add to Home screen**. This browser install is free and does not require a Play Store listing; it uses the hosted website and updates when the site updates.
