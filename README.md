@@ -1,10 +1,12 @@
 # Loop — one idea at a time
 
-Loop is a phone-first study studio for a specific moment: a learner is stuck on one idea and needs a clear way in. A short lesson pairs a plain explanation with an everyday analogy and four small steps. Then the learner can practise recall, flip through flashcards or follow a ten-minute plan.
+Loop is a phone-first learning studio for the moment a student gets stuck. It turns one question into a small, repeatable learning loop: choose a level, find an idea, learn it in plain language, practise recall, and keep useful notes for later. The same flow is designed to serve school learners through engineering students without assuming they all need the same explanation.
 
 ## Live demo
 
 [Open Loop on GitHub Pages](https://dheekshithchalla.github.io/loop-study-studio/)
+
+[Watch the short demo](https://www.youtube.com/shorts/J19-Dt_j5fg)
 
 ## Install Loop on Android
 
@@ -18,7 +20,16 @@ The India Edition is organised by Reskilll (Newdev Technologies Private Limited)
 
 ### The idea
 
-Make a phone a pocket-sized, welcoming tutor. A learner can look up a concept from primary school through engineering, ask a question by voice or text, scan a problem, and get a short explanation they can act on. Loop then turns that lesson into practice and a simple way to keep learning over time.
+Students often have a question at the exact moment a teacher, classmate or tutor is unavailable. Loop makes a phone a pocket-sized study space: learners can search a concept across four stages, ask by text or voice, or start with a textbook photo when the AI service is enabled. Each lesson is followed by retrieval practice, flashcards, editable notes and a short study plan. The aim is not to collect answers; it is to help a learner explain the idea back and know what to revisit.
+
+### The learning loop
+
+1. **Find:** choose a learning stage and search the 48-topic starter shelf, or open a source-linked reference for another concept.
+2. **Understand:** read a short explanation, a familiar analogy and a few ordered steps.
+3. **Practise:** check recall with a scored quiz, flip through flashcards or follow a ten-minute plan.
+4. **Keep going:** save the lesson or notes and see device-local progress, streaks and quiz accuracy.
+
+This end-to-end loop is the core product decision: the answer is connected to practice and a next step in the same mobile experience.
 
 ### Why it fits a mobile-first challenge
 
@@ -27,7 +38,20 @@ Make a phone a pocket-sized, welcoming tutor. A learner can look up a concept fr
 - **Learning that continues after the answer:** flashcards, quizzes, saved notes, a focus timer and streaks encourage active recall and regular practice.
 - **A broad education use case:** the searchable concept shelf spans early school learning through engineering topics.
 
-The current public prototype is a responsive web app. Its camera and voice features use browser capabilities, and generated AI answers require a separately deployed server API. It does not currently claim iQOO-specific device integration or on-device AI. Any hackathon submission should be built and presented in line with the event's current rules, including its requirements for original work and the iQOO 16 experience.
+The current public prototype is a responsive web app. Voice input and photo selection use browser capabilities. Generated AI answers and photo understanding need a separately deployed server API and a private provider key; they are not active on the static GitHub Pages demo. Loop does not claim iQOO-specific device integration or on-device AI yet. A prototype-round build should validate the complete interaction on the iQOO 16 and follow the event's current rules.
+
+### Round 1 criteria, answered directly
+
+| Criterion | What Loop brings | Evidence and current limit |
+| --- | --- | --- |
+| **Innovation** | Connects a level-aware explanation to recall practice, revision and a next study step in one learning loop. | The guided lesson, quiz, flashcards, notes and plan can be explored in the public demo. The starter shelf and reference fallback are not generated AI. |
+| **Mobile relevance** | Starts from the way a student naturally asks for help on a phone: type, supported voice input or a textbook photo; keeps personal study progress on the device. | The responsive PWA and browser input flows are available. Photo understanding needs the private API, and the current prototype has no iQOO-only device integration. |
+| **Feasibility** | Uses a small web app, device-local storage and one serverless coaching endpoint. | Core study activities work without a sign-in. Generated AI features still need a deployed endpoint and a private API key. |
+| **Real-world impact** | Targets the gap between getting an answer and being able to explain the idea back. | Improvement has not been measured. The proposed volunteer pilot and measures are described below; they are evaluation plans, not claimed results. |
+
+### Real-world impact and how we will measure it
+
+The intended outcome is that a learner can explain one concept more clearly after a short Loop session and can identify what to practise next. The prototype now offers an optional four-step confidence check before a lesson and after its quiz, alongside quiz accuracy. It shows the average self-reported change and number of paired check-ins, and can download an aggregate JSON snapshot with no name, account, topic or photo. These are local prototype measures, not results from a learner study or proof of academic improvement. A next step is a small, consent-based student pilot that reports sample size, completion and return-to-review rates alongside these limits.
 
 ## Team
 
@@ -37,13 +61,13 @@ The current public prototype is a responsive web app. Its camera and voice featu
 
 - A searchable 48-topic starter shelf spanning Grades 1–5, 6–8, 9–12 and engineering.
 - Search for topics beyond the shelf and open a source-linked Wikipedia overview.
-- Level-aware AI explanations, question scanning, quiz creation, revision notes and doubt answers through the server API.
+- A serverless AI API for level-aware explanations, question scanning, revision notes and doubt answers; generated answers require a deployment and private API key.
 - A scored quick check, tap-to-reveal flashcards, editable notes, an animated visual walkthrough and a checkable study plan.
 - Voice commands for lessons and study actions where browser speech recognition is available.
 - A pause/resume/reset focus timer, saved lesson and note library, streaks, accuracy and spark-point ranks.
 - Responsive layouts, offline caching and device-local saved topics; no account is needed.
 
-Featured lessons are authored demo content. Search beyond the starter shelf can retrieve an article overview as a reference guide. The public GitHub Pages demo cannot run the AI server endpoint, so it does not claim guided or reference content came from a language model. Scanning a photo and asking an AI doubt solver require the API deployment.
+Featured lessons are authored demo content. Search beyond the starter shelf can retrieve an article overview as a reference guide. The public GitHub Pages demo cannot run the AI server endpoint, so generated answers, AI doubt solving and photo understanding are unavailable there. The demo labels its local lesson and reference fallbacks honestly.
 
 ## AI API
 
