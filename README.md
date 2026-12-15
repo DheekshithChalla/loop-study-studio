@@ -10,7 +10,7 @@ Loop is a phone-first learning studio for the moment a student gets stuck. It tu
 
  [APK Download Link](https://github.com/DheekshithChalla/loop-study-studio/releases/download/v0.1.0-demo/loop-android-demo-v0.1.0.apk)
 
- **Don't worry Loop's APK is not Harmfull, Just Launch it and Download it in you Phone.**
+ **Don't worry, Loop's APK is not Harmfull, Just Launch it and Download it in you Phone.**
 
 ## Install Loop on Android
 
