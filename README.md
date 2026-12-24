@@ -38,22 +38,9 @@ This end-to-end loop is the core product decision: the answer is connected to pr
 
 The current public prototype is a responsive web app. Voice input and photo selection use browser capabilities. Generated AI answers and photo understanding need a separately deployed server API and a private provider key; they are not active on the static GitHub Pages demo. Loop does not claim iQOO-specific device integration or on-device AI yet. A prototype-round build should validate the complete interaction on the iQOO 16 and follow the event's current rules.
 
-### Round 1 criteria, answered directly
-
-| Criterion | What Loop brings | Evidence and current limit |
-| --- | --- | --- |
-| **Innovation** | Connects a level-aware explanation to recall practice, revision and a next study step in one learning loop. | The guided lesson, quiz, flashcards, notes and plan can be explored in the public demo. The starter shelf and reference fallback are not generated AI. |
-| **Mobile relevance** | Starts from the way a student naturally asks for help on a phone: type, supported voice input or a textbook photo; keeps personal study progress on the device. | The responsive PWA and browser input flows are available. Photo understanding needs the private API, and the current prototype has no iQOO-only device integration. |
-| **Feasibility** | Uses a small web app, device-local storage and one serverless coaching endpoint. | Core study activities work without a sign-in. Generated AI features still need a deployed endpoint and a private API key. |
-| **Real-world impact** | Targets the gap between getting an answer and being able to explain the idea back. | Improvement has not been measured. The proposed volunteer pilot and measures are described below; they are evaluation plans, not claimed results. |
-
 ### Real-world impact and how we will measure it
 
 The intended outcome is that a learner can explain one concept more clearly after a short Loop session and can identify what to practise next. The prototype now offers an optional four-step confidence check before a lesson and after its quiz, alongside quiz accuracy. It shows the average self-reported change and number of paired check-ins, and can download an aggregate JSON snapshot with no name, account, topic or photo. These are local prototype measures, not results from a learner study or proof of academic improvement. A next step is a small, consent-based student pilot that reports sample size, completion and return-to-review rates alongside these limits.
-
-## Team
-
-**Dheekshith Challa** and **Shravan Kumar S** are first-year B.Tech Information Science and Engineering students at NMIT, Bengaluru.
 
 ## What works in the public demo
 
